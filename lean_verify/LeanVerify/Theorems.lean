@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms tantal_reentrancy_blocked
+#print axioms tantal_underpaid_rejected
+#print axioms tantal_zero_owner_rejected
+#print axioms tantal_mint_preserves_cap
+#print axioms tantal_mint_conserves_supply_diff
+end LeanVerify
